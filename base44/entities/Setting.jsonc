@@ -1,0 +1,29 @@
+{
+  "name": "Setting",
+  "type": "object",
+  "properties": {
+    "store_name": {
+      "type": "string",
+      "default": "SafatyUndangan"
+    },
+    "store_tagline": {
+      "type": "string"
+    },
+    "store_address": {
+      "type": "string"
+    },
+    "store_phone": {
+      "type": "string"
+    },
+    "nota_counter": {
+      "type": "number",
+      "default": 0
+    },
+    "login_background_url": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "store_name"
+  ]
+}

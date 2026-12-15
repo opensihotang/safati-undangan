@@ -1,0 +1,28 @@
+{
+  "name": "Category",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "editable_in_cart": {
+      "type": "boolean",
+      "default": false
+    },
+    "is_spanduk": {
+      "type": "boolean",
+      "default": false
+    },
+    "has_harga_umum": {
+      "type": "boolean",
+      "default": true
+    },
+    "has_harga_reseller": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

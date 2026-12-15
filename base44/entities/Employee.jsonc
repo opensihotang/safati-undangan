@@ -1,0 +1,47 @@
+{
+  "name": "Employee",
+  "type": "object",
+  "properties": {
+    "username": {
+      "type": "string"
+    },
+    "password": {
+      "type": "string"
+    },
+    "full_name": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "photo_url": {
+      "type": "string"
+    },
+    "role": {
+      "type": "string",
+      "enum": [
+        "manager",
+        "karyawan"
+      ],
+      "default": "karyawan"
+    },
+    "allowed_menus": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "reset_code": {
+      "type": "string"
+    },
+    "reset_code_expires": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "username",
+    "password",
+    "full_name"
+  ]
+}

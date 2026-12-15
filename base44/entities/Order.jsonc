@@ -1,0 +1,145 @@
+{
+  "name": "Order",
+  "type": "object",
+  "properties": {
+    "nota_number": {
+      "type": "string"
+    },
+    "customer_name": {
+      "type": "string"
+    },
+    "customer_wa": {
+      "type": "string"
+    },
+    "admin_name": {
+      "type": "string"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "product_id": {
+            "type": "string"
+          },
+          "product_name": {
+            "type": "string"
+          },
+          "quantity": {
+            "type": "number"
+          },
+          "price": {
+            "type": "number"
+          },
+          "discount": {
+            "type": "number",
+            "default": 0
+          },
+          "category_id": {
+            "type": "string"
+          },
+          "category_name": {
+            "type": "string"
+          },
+          "editable_in_cart": {
+            "type": "boolean"
+          },
+          "spanduk": {
+            "type": "boolean"
+          },
+          "price_type": {
+            "type": "string"
+          },
+          "reseller_name": {
+            "type": "string"
+          },
+          "tinggi_cm": {
+            "type": "number"
+          },
+          "lebar_cm": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "subtotal": {
+      "type": "number",
+      "default": 0
+    },
+    "discount": {
+      "type": "number",
+      "default": 0
+    },
+    "dp": {
+      "type": "number",
+      "default": 0
+    },
+    "total": {
+      "type": "number",
+      "default": 0
+    },
+    "remaining_debt": {
+      "type": "number",
+      "default": 0
+    },
+    "paid_amount": {
+      "type": "number",
+      "default": 0
+    },
+    "payment_method": {
+      "type": "string",
+      "enum": [
+        "cash",
+        "transfer"
+      ],
+      "default": "cash"
+    },
+    "transfer_proofs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string"
+          },
+          "amount": {
+            "type": "number"
+          },
+          "type": {
+            "type": "string"
+          },
+          "date": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "cancelled",
+        "completed"
+      ],
+      "default": "active"
+    },
+    "work_status": {
+      "type": "string",
+      "enum": [
+        "proses",
+        "selesai"
+      ],
+      "default": "proses"
+    },
+    "pelunasan_date": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "pelunasan_admin": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "customer_name"
+  ]
+}

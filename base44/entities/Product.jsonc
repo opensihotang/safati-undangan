@@ -1,0 +1,50 @@
+{
+  "name": "Product",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "price": {
+      "type": "number",
+      "default": 0
+    },
+    "stock": {
+      "type": "number",
+      "default": 0
+    },
+    "stock_tinggi_cm": {
+      "type": "number",
+      "default": 0
+    },
+    "stock_lebar_cm": {
+      "type": "number",
+      "default": 0
+    },
+    "category_id": {
+      "type": "string"
+    },
+    "category_name": {
+      "type": "string"
+    },
+    "photo_url": {
+      "type": "string"
+    },
+    "price_reseller": {
+      "type": "number",
+      "default": 0
+    },
+    "price_cetak": {
+      "type": "number",
+      "default": 0
+    },
+    "price_cetak_desain": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "name",
+    "price"
+  ]
+}
